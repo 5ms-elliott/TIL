@@ -96,3 +96,8 @@ array
 指定した式がスカラー値として評価されるかを調べます。   
 スカラー値：　int, float, string, bool のいずれか  
 ```is_scalar(mixed $value): bool``` 
+
+#  array_search()
+指定した値を検索し **最初に見つかった要素のキー（インデックス）** を返す。  
+```array_search(検索値, 検索対象配列, 型比較か)```  
+型比較：第3引数にtrueを指定すると厳密比較（===）

@@ -105,3 +105,22 @@ array
 # in_array()
 指定した値が配列に含まれているかだけ確認。存在する場合はtrue、存在しない場合はfalse。 
 ```in_array(検索値, 検索対象配列, 型比較か)```
+
+# array_replace() 
+array の値をそれ以降の配列の同じ要素の値で置き換え。 
+```
+<?php 
+$array1 = ["東京","大阪","名古屋"]; 
+$replace = [0=>"京都"]; 
+$val1 = array_replace($array1,$replace); 
+print_r($val1); 
+```
+結果
+```
+Array 
+( 
+  [0] => 京都 
+  [1] => 大阪 
+  [2] => 名古屋 
+)
+```

@@ -27,3 +27,21 @@ export default function App() {
 ```
 ※fallback には 任意の React ノード（JSX）が指定可能。  
 　読み込み中は fallback が表示され、読み込み完了後に本来のコンポーネントが表示されます。 
+
+## 三項演算子 
+JSX内ではif文が使えない為、三項演算子がよく使われる。ネストは可読性が一気に下がるので避ける。 
+```
+return ( 
+   <div>  
+      {isLoggedIn ? <Dashboard /> : <LoginForm />} 
+   </div> 
+); 
+```
+表示/非表示の切り替えだけであれば、&&も使える。 
+```
+return ( 
+   <div> 
+      {hasError && <ErrorMessage />} 
+   </div> 
+); 
+```

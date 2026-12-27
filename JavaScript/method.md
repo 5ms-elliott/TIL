@@ -41,3 +41,11 @@ lists.forEach( function( value ) {
 第１引数： value / 現在の要素  
 第２引数： index / 現在の要素のインデックス  
 第３引数： array / 元の配列 
+
+## filter 
+特定の条件を指定することによって、配列の中から該当するデータだけを抽出する。 
+```
+const sampleArray = [1, 2, 3, 4, 5]; 
+const resultArray = sampleArray.filter(num => num % 2 === 0); 
+console.log(resultArray); 
+```

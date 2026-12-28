@@ -49,3 +49,22 @@ const sampleArray = [1, 2, 3, 4, 5];
 const resultArray = sampleArray.filter(num => num % 2 === 0); 
 console.log(resultArray); 
 ```
+
+## reduce 
+配列内の要素を１つの値にまとめる際に使用する。  
+隣り合う要素に対して同時に関数を実行し、その演算結果を単一の値として取得する。 
+```
+const sampleArray = [1, 2, 3]; 
+const result = sampleArray.reduce(function(num1, num2) { 
+    console.log("num1：" + num1); 
+    console.log("num2：" + num2); 
+    return num1 + num2; 
+}); 
+
+console.log("合計：" + result) 
+```
+コールバック関数に指定可能な引数  
+第1引数 … 処理中の要素の１つ前の要素か、１つ前のループで実行された関数結果、もしくは指定の初期値のいずれか  
+第2引数 … 処理中の要素  
+第3引数 … インデックス  
+第4引数 … メソッドで処理している配列 

@@ -86,3 +86,28 @@ console.log(samlpeMap.has("apple"));　　　　　　　対象のキーが存�
 
 samlpeMap.delete("apple");　　　　　　　　　　　　　　　格納済みの要素を削除 
 ```
+
+【ループ処理】 
+・キーを取得する場合 
+```
+// keysメソッドを使用 
+for (let key of map.keys()) { 
+    // 処理内容 
+} 
+```
+
+・値を取得する場合 
+```
+// valuesメソッドを使用 
+for (let value of map.values()) { 
+    // 処理内容 
+} 
+```
+
+・どちらも取得する場合 
+```
+// オブジェクトの分割代入を使用 
+for (let [key, value] of map) { 
+    // 処理内容 
+} 
+```

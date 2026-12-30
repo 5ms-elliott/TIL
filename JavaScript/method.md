@@ -68,3 +68,21 @@ console.log("合計：" + result)
 第2引数 … 処理中の要素  
 第3引数 … インデックス  
 第4引数 … メソッドで処理している配列 
+
+## Mapオブジェクト 
+キーと値を１つのペアとして格納し、それぞれのペアを配列のようにまとめて管理するデータ構造。 
+主に連想配列や辞書などと呼ばれるものと同じ構造で、データを管理する。 
+```
+const samlpeMap = new Map();　　　　　　　　　　　インスタンス生成 
+samlpeMap.set("apple", 10);　　　　　　　　　　　　　setメソッドで要素を格納 
+
+const samlpeMap = new Map([["apple", 10], ["orange", 15]]);　インスタンス生成時に初期値を指定する場合 
+
+console.log("apple：" + samlpeMap.get("apple") + “個”);　　　　　getメソッドで格納した要素を取得 
+
+console.log("orange：" + samlpeMap.get("orange") + “個”); 
+
+console.log(samlpeMap.has("apple"));　　　　　　　対象のキーが存在するか事前に確認  
+
+samlpeMap.delete("apple");　　　　　　　　　　　　　　　格納済みの要素を削除 
+```
